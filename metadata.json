@@ -1,0 +1,5 @@
+{
+  "name": "CHECKLIST",
+  "description": "A mobile-optimized inventory tracking application for cafe ingredients, mirroring physical checking sheets.",
+  "requestFramePermissions": []
+}
